@@ -1,0 +1,14 @@
+[11:55:46]  WARN  [h3] Please prefer using message for longer error messages instead of statusMessage. In the future, statusMessage will be sanitized by default.
+ ERROR  Registration Error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string                                      11:55:47
+
+    at node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async PrismaPgAdapter.performIO (/C:/Users/sql/Desktop/demovarexam/node_modules/@prisma/adapter-pg/dist/index.mjs:618:22)
+    at async PrismaPgAdapter.queryRaw (/C:/Users/sql/Desktop/demovarexam/node_modules/@prisma/adapter-pg/dist/index.mjs:568:30)
+    at async e.interpretNode (node_modules\@prisma\client\runtime\client.js:11:44601)
+    at async e.interpretNode (node_modules\@prisma\client\runtime\client.js:11:45045)
+    at async e.interpretNode (node_modules\@prisma\client\runtime\client.js:11:46265)
+    at async e.run (node_modules\@prisma\client\runtime\client.js:11:43315)
+    at async e.execute (node_modules\@prisma\client\runtime\client.js:57:815)
+    at async jt.request (node_modules\@prisma\client\runtime\client.js:58:2399)
+[11:55:47]  WARN  [h3] Please prefer using message for longer error messages instead of statusMessage. In the future, statusMessage will be sanitized by default.
